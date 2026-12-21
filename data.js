@@ -57,31 +57,34 @@ const GAME_DATA = {
     {
       name: "Presidentes",
       questions: [
-        // Ejemplos: verifica y agrega el video.
         {
-          question: "¿Qué presidente le dijo a Fidel Castro \"comes y te vas\"?",
-          options: ["Vicente Fox", "Felipe Calderón", "Ernesto Zedillo"],
-          video: null,
+          // Elección 2006
+          question: "¿Qué presidente dijo \"haiga sido como haiga sido\"?",
+          options: ["Felipe Calderón", "Vicente Fox", "Enrique Peña Nieto"],
+          video: null, // TODO: link del video
         },
         {
-          question: "¿Quién respondió \"¿Y yo por qué?\"",
-          options: ["Vicente Fox", "Enrique Peña Nieto", "Carlos Salinas"],
-          video: null,
+          // Primer debate presidencial, 22 de abril de 2018
+          question: "En el debate de 2018, ¿qué propuso El Bronco para los funcionarios que roben?",
+          options: ["Mocharles la mano", "Encerrarlos en las Islas Marías", "Ponerlos a barrer el Zócalo"],
+          video: null, // TODO: link del video
         },
         {
-          question: "En la FIL 2011, ¿qué no pudo contestar Peña Nieto?",
-          options: ["Tres libros que marcaron su vida", "La letra del himno nacional", "Cuántos estados tiene México"],
-          video: null,
+          // Último Grito, 15 de septiembre de 2018
+          question: "En su último Grito, ¿qué intentó hacer Peña Nieto con las manos?",
+          options: ["Un corazón", "La señal de amor y paz", "Un pulgar arriba"],
+          video: null, // TODO: link del video
         },
         {
-          question: "¿Quién dijo \"haiga sido como haiga sido\"?",
-          options: ["Felipe Calderón", "Vicente Fox", "AMLO"],
-          video: null,
+          // TODO: confirmar la frase exacta del clip
+          question: "Peña Nieto dijo que estaba a un minuto de aterrizar... \"no, menos, como a...\"",
+          options: ["Cinco minutos", "Treinta segundos", "Diez segundos"],
+          video: null, // TODO: link del video
         },
         {
-          question: "Según AMLO, la corrupción es...",
-          options: ["Fuchi, guácala", "Me canso ganso", "Abrazos, no balazos"],
-          video: null,
+          question: "¿Qué dos ciudades confundió Peña Nieto con estados?",
+          options: ["León y Lagos de Moreno", "Monterrey y Saltillo", "Cancún y Acapulco"],
+          video: null, // TODO: link del video
         },
       ],
     },
