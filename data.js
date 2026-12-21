@@ -44,7 +44,7 @@ const GAME_DATA = {
           // "Ojalá pase por 50 más"
           question: "¿Qué le deseó Alfredo Adame a Andrea Legarreta cuando le dijeron que estaba pasando por malos momentos?",
           options: ["Que se queme en leña verde en el infierno", "Que se mejore, y que cuenta con todo mi apoyo", "No me importa"],
-          video: null, // TODO: link del video
+          video: { youtube: "F8UkYC2b1LA", start: 45 },
         },
         {
           // TODO: 3 recomendaciones a Carlos Trejo
