@@ -24,11 +24,34 @@ const GAME_DATA = {
     {
       name: "Alfredo Adame",
       questions: [
-        { question: "Pregunta pendiente (200)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        {
+          // Luisito Rey Show, enero 2024
+          question: "Cuando le preguntaron por Goku, Adame contestó...",
+          options: ["\"¿Te refieres a Magaly Chávez?\"", "\"¿Te refieres a Carlos Trejo?\"", "\"¿Ese quién es, otro actor?\""],
+          video: null, // TODO: link del video
+        },
+        {
+          question: "¿A quién le dijo Adame \"¡Quítate, perra!\" en pleno programa matutino?",
+          options: ["Andrea Legarreta", "Galilea Montijo", "Magaly Chávez"],
+          video: null, // TODO: link del video
+        },
+        {
+          question: "¿En qué reality reveló Adame su fórmula para verse joven?",
+          options: ["La Casa de los Famosos México", "La Granja VIP", "Los 50"],
+          video: { youtube: "TadJhm6nAVM" },
+        },
+        {
+          // TODO: "Ojalá pase por 50 más"
+          question: "Pregunta pendiente: \"Ojalá pase por 50 más\"",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+        },
+        {
+          // TODO: 3 recomendaciones a Carlos Trejo
+          question: "Pregunta pendiente: las 3 recomendaciones a Carlos Trejo",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+        },
       ],
     },
     {
