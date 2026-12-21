@@ -127,31 +127,31 @@ const GAME_DATA = {
           // Febrero 2011, entrevista por la película "The Rite"
           question: "¿A qué actor le preguntó López Dóriga \"Juay de rito?\"",
           options: ["Anthony Hopkins", "Robert De Niro", "Al Pacino"],
-          video: null, // TODO: link del video
+          video: { youtube: "QxJN6q1GRiw", start: 10 },
         },
         {
           question: "¿Qué le pasó a Lolita Ayala en pleno noticiero?",
           options: ["Se le atoró una flema", "Se quedó dormida", "Se le cayó la peluca"],
-          video: null, // TODO: link del video
+          video: { youtube: "eUjv0XF1jy4" },
         },
         {
           // Marcos Martínez Soriano, 2015
           question: "En el meme de \"Avísenme\", ¿qué le pasó al conductor?",
           options: ["Siguió hablando sin saber que estaba al aire", "Se le olvidó la noticia que iba a leer", "Se le fue la luz al estudio"],
-          video: null, // TODO: link del video
+          video: { youtube: "D3pMV5e_g04" },
         },
         {
-          // TODO: "No que cabrón"
-          question: "Pregunta pendiente: \"No que cabrón\"",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // Después de una entrevista con un hombre con hipertricosis
+          question: "¿Qué dijo Danielle Dithurbide, sin saber que seguía al aire, después de entrevistar a un hombre con hipertricosis?",
+          options: ["\"No, qué cabrón\"", "\"Qué bárbaro, ¿no?\"", "\"Pobrecito señor\""],
+          video: { youtube: "6Coug-IzG-k" },
           dailyDouble: true,
         },
         {
-          // TODO: Familia Ledezma, "madas"
-          question: "Pregunta pendiente: Familia Ledezma",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // Lo trolearon en los saludos de los televidentes
+          question: "Leyendo comentarios de los televidentes, ¿a qué familia le mandó saludos el conductor?",
+          options: ["Familia Ledezma Madas", "Familia Rosas Pinto", "Familia Garza Pérez"],
+          video: { youtube: "DrA0VfhpnTY" },
         },
       ],
     },
