@@ -193,11 +193,36 @@ const GAME_DATA = {
     {
       name: "Entrevistas",
       questions: [
-        { question: "Pregunta pendiente (200)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        {
+          // TODO: "Cómete un pan"
+          question: "Pregunta pendiente: \"Cómete un pan\"",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+        },
+        {
+          // Video viral de 2008 (TODO: confirmar que es el mismo meme)
+          question: "En el meme de \"¡Tengo miedo!\", ¿dónde estaba el señor?",
+          options: ["En una revisión de tránsito", "En el dentista", "En una casa embrujada"],
+          video: null, // TODO: link del video
+        },
+        {
+          // TODO: "50 mil pesos"
+          question: "Pregunta pendiente: \"50 mil pesos\"",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+        },
+        {
+          // TODO: Borracho, "lonche"
+          question: "Pregunta pendiente: borracho del lonche",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+        },
+        {
+          // TODO: Reportero se cae en la arena y llora
+          question: "Pregunta pendiente: reportero que se cae en la arena",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+        },
       ],
     },
   ],
