@@ -36,8 +36,8 @@ const GAME_DATA = {
           video: { youtube: "oZexDdQYSL8" }, // Hoy, 1999
         },
         {
-          question: "¿En qué reality reveló Adame su fórmula para verse joven?",
-          options: ["La Casa de los Famosos México", "La Granja VIP", "Los 50"],
+          question: "Menciona uno de los consejos de Alfredo Adame para verse joven",
+          options: ["Tonayán del Oxxo", "WD-40", "Leche de burra"],
           video: { youtube: "TadJhm6nAVM" },
         },
         {
