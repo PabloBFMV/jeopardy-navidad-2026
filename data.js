@@ -95,28 +95,28 @@ const GAME_DATA = {
           // Capítulo "Un corazón no tiene color" (temporada 9)
           question: "¿Qué dijo el papá al ver por primera vez a su bebé?",
           options: ["\"¿Negro? ¿Mi hijo es negro?\"", "\"¿Güero? ¿Mi hijo es güero?\"", "\"¿Pelón? ¿Mi hijo es pelón?\""],
-          video: null, // TODO: link del video
+          video: { youtube: "K1GhBfCG0F8" },
         },
         {
           question: "Completa la frase: \"No hay duda, eres...\"",
           options: ["Emo", "Gótico", "Darketo"],
-          video: null, // TODO: link del video
+          video: { youtube: "Yk_gFkUu5Bg", start: 30 },
         },
         {
-          question: "Completa la frase: \"No somos emos, somos...\"",
+          question: "Completa la frase: \"No somos emos, sólo somos...\"",
           options: ["Diferentes", "Incomprendidos", "Artistas"],
-          video: null, // TODO: link del video
+          video: { youtube: "IySKxzaTinc", start: 13 },
         },
         {
           question: "Completa la frase: \"Hija, ¿eres...?\"",
           options: ["Lesbiana", "Emo", "Vegana"],
-          video: null, // TODO: link del video
+          video: { youtube: "MXJzPfKGYSQ" },
         },
         {
-          // TODO: Negranieves
-          question: "Pregunta pendiente: Negranieves",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // La abuela ve a su nieta disfrazada de Blancanieves
+          question: "¿Cómo le dijo la abuela a su nieta morena disfrazada de Blancanieves?",
+          options: ["Negranieves", "Blancanoches", "La Morenita del Bosque"],
+          video: { youtube: "sMlhi-tr9gs", start: 9 },
         },
       ],
     },
