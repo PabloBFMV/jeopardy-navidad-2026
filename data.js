@@ -47,10 +47,10 @@ const GAME_DATA = {
           video: { youtube: "F8UkYC2b1LA", start: 45 },
         },
         {
-          // TODO: 3 recomendaciones a Carlos Trejo
-          question: "Pregunta pendiente: las 3 recomendaciones a Carlos Trejo",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // 3 recomendaciones a Carlos Trejo
+          question: "¿Cuál es uno de los 3 consejos que Alfredo Adame le dio a Carlos Trejo?",
+          options: ["Que te bañes", "Que seas más hombre", "Que te mueras"],
+          video: { youtube: "rJKvBAC8vzE", start: 4602 }, // 1:16:42
         },
       ],
     },
