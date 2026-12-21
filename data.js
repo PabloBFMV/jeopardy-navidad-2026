@@ -33,7 +33,7 @@ const GAME_DATA = {
         {
           question: "¿A quién le dijo Adame \"¡Quítate, perra!\" en pleno programa matutino?",
           options: ["Andrea Legarreta", "Galilea Montijo", "Magaly Chávez"],
-          video: null, // TODO: link del video
+          video: { youtube: "oZexDdQYSL8" }, // Hoy, 1999
         },
         {
           question: "¿En qué reality reveló Adame su fórmula para verse joven?",
