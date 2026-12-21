@@ -178,13 +178,13 @@ const GAME_DATA = {
         },
         {
           // 16 de marzo de 2008
-          question: "¿Dónde fue la famosa batalla de emos contra punks en 2008?",
-          options: ["Glorieta de Insurgentes", "Fuente de Cibeles", "Monumento a la Revolución"],
+          question: "¿Quién detuvo la pelea de punks vs emos en 2008?",
+          options: ["Un grupo de Hare Krishna", "Los granaderos", "Un mariachi"],
           video: { youtube: "rwFDXYmbqnQ", start: 109 }, // 1:49,
         },
         {
           // "Masturbante"
-          question: "¿Qué estaba enseñando a hacer Galilea Montijo cuando se le salió \"masturbante\"?",
+          question: "¿Qué estaba enseñando a hacer Galilea Montijo cuando tuvo su famoso error de palabra?",
           options: ["Un turbante", "Una trenza", "Un chongo"],
           video: { youtube: "nVcU3DyZuik" },
         },
