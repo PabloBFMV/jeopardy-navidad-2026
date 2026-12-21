@@ -123,11 +123,36 @@ const GAME_DATA = {
     {
       name: "Noticieros",
       questions: [
-        { question: "Pregunta pendiente (200)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null, dailyDouble: true },
-        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        {
+          // Febrero 2011, entrevista por la película "The Rite"
+          question: "¿A qué actor le preguntó López Dóriga \"Juay de rito?\"",
+          options: ["Anthony Hopkins", "Robert De Niro", "Al Pacino"],
+          video: null, // TODO: link del video
+        },
+        {
+          question: "¿Qué le pasó a Lolita Ayala en pleno noticiero?",
+          options: ["Se le atoró una flema", "Se quedó dormida", "Se le cayó la peluca"],
+          video: null, // TODO: link del video
+        },
+        {
+          // Marcos Martínez Soriano, 2015
+          question: "En el meme de \"Avísenme\", ¿qué le pasó al conductor?",
+          options: ["Siguió hablando sin saber que estaba al aire", "Se le olvidó la noticia que iba a leer", "Se le fue la luz al estudio"],
+          video: null, // TODO: link del video
+        },
+        {
+          // TODO: "No que cabrón"
+          question: "Pregunta pendiente: \"No que cabrón\"",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+          dailyDouble: true,
+        },
+        {
+          // TODO: Familia Ledezma, "madas"
+          question: "Pregunta pendiente: Familia Ledezma",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+          video: null,
+        },
       ],
     },
     {
