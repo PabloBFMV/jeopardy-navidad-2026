@@ -194,34 +194,31 @@ const GAME_DATA = {
       name: "Entrevistas",
       questions: [
         {
-          // TODO: "Cómete un pan"
-          question: "Pregunta pendiente: \"Cómete un pan\"",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // "Las aventuras del trapo"
+          question: "¿Qué quería el señor que te comieras antes de ponerse a cantar en esta famosa entrevista?",
+          options: ["Un pan", "Unos tacos", "Un Gansito"],
+          video: { youtube: "bH9bSyIE8_8", start: 50 },
         },
         {
-          // Video viral de 2008 (TODO: confirmar que es el mismo meme)
-          question: "En el meme de \"¡Tengo miedo!\", ¿dónde estaba el señor?",
-          options: ["En una revisión de tránsito", "En el dentista", "En una casa embrujada"],
-          video: null, // TODO: link del video
+          question: "¿Qué tiene este señor en una parada de tránsito?",
+          options: ["Miedo", "Prisa", "Hambre"],
+          video: { youtube: "p7zevPed3Ss" },
         },
         {
-          // TODO: "50 mil pesos"
-          question: "Pregunta pendiente: \"50 mil pesos\"",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          question: "¿Cuánto dinero le robaron al señor borracho conocido como \"El Canaca\"?",
+          options: ["50 mil pesos", "500 pesos", "5 millones de pesos"],
+          video: { youtube: "Df5NJymyR8Q", start: 6 },
         },
         {
-          // TODO: Borracho, "lonche"
-          question: "Pregunta pendiente: borracho del lonche",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // Show de la barandilla
+          question: "¿Qué le pide este señor borracho a su mamá?",
+          options: ["Unos lonches", "Las llaves del carro", "Otra cerveza"],
+          video: { youtube: "tRfaK9-1o7o" },
         },
         {
-          // TODO: Reportero se cae en la arena y llora
-          question: "Pregunta pendiente: reportero que se cae en la arena",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          question: "Este entrevistador se cae de una \"píldora\". ¿Qué es realmente?",
+          options: ["Un montón de tierra", "Una duna de arena", "Un tope"],
+          video: { youtube: "lZ5-vSDaGTc" },
         },
       ],
     },
