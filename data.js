@@ -92,14 +92,32 @@ const GAME_DATA = {
       name: "Rosa de Guadalupe",
       questions: [
         {
-          question: "¿Qué siente el protagonista cuando llega el milagro?",
-          options: ["Un airecito", "Un escalofrío", "Ganas de llorar"],
+          // Capítulo "Un corazón no tiene color" (temporada 9)
+          question: "¿Qué dijo el papá al ver por primera vez a su bebé?",
+          options: ["\"¿Negro? ¿Mi hijo es negro?\"", "\"¿Güero? ¿Mi hijo es güero?\"", "\"¿Pelón? ¿Mi hijo es pelón?\""],
+          video: null, // TODO: link del video
+        },
+        {
+          question: "Completa la frase: \"No hay duda, eres...\"",
+          options: ["Emo", "Gótico", "Darketo"],
+          video: null, // TODO: link del video
+        },
+        {
+          question: "Completa la frase: \"No somos emos, somos...\"",
+          options: ["Diferentes", "Incomprendidos", "Artistas"],
+          video: null, // TODO: link del video
+        },
+        {
+          question: "Completa la frase: \"Hija, ¿eres...?\"",
+          options: ["Lesbiana", "Emo", "Vegana"],
+          video: null, // TODO: link del video
+        },
+        {
+          // TODO: Negranieves
+          question: "Pregunta pendiente: Negranieves",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
           video: null,
         },
-        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
       ],
     },
     {
