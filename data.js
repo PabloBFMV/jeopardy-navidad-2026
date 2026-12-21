@@ -159,18 +159,35 @@ const GAME_DATA = {
       name: "TV Mexicana",
       questions: [
         {
-          question: "¿En qué telenovela gritó Soraya Montenegro \"¡Maldita lisiada!\"?",
-          options: ["María la del Barrio", "Marimar", "Rosalinda"],
-          video: null,
+          // Ventaneando, anuncio en vivo de Hellmann's
+          question: "Anunciando mayonesa Hellmann's en vivo, ¿qué marca dijo Pedro Sola?",
+          options: ["McCormick", "Kraft", "La Costeña"],
+          video: null, // TODO: link del video
         },
         {
-          question: "¿Quién lo hacía \"sin querer queriendo\"?",
-          options: ["El Chavo del 8", "El Chapulín Colorado", "Chabelo"],
+          // Sopa de Videos (Cámara Infraganti), 1995
+          question: "¿Qué canción bailaba la botarga del Cacahuatazo antes de caerse?",
+          options: ["El Ratón Vaquero", "La Macarena", "Payaso de Rodeo"],
+          video: null, // TODO: link del video
+        },
+        {
+          // Ventaneando
+          question: "¿Qué se tragó Pedro Sola en vivo junto con su café?",
+          options: ["Una mosca de panteón", "Una cucaracha", "Un arete de Pati Chapoy"],
+          video: null, // TODO: link del video
+        },
+        {
+          // 16 de marzo de 2008
+          question: "¿Dónde fue la famosa batalla de emos contra punks en 2008?",
+          options: ["Glorieta de Insurgentes", "Fuente de Cibeles", "Monumento a la Revolución"],
+          video: null, // TODO: link del video
+        },
+        {
+          // TODO: "Masturbante", Andrea Legarreta
+          question: "Pregunta pendiente: \"Masturbante\" de Andrea Legarreta",
+          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
           video: null,
         },
-        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
-        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
       ],
     },
     {
