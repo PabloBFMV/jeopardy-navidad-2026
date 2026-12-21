@@ -9,6 +9,7 @@
 //    video:       de dónde sale el meme (opcional, puede ser null)
 //                   YouTube:  { youtube: "dQw4w9WgXcQ", start: 42, end: 55 }
 //                   Local:    { file: "videos/adame.mp4", start: 3, end: 12 }
+//                   GIF:      { file: "https://media.tenor.com/....mp4", loop: true }
 //                 start/end en segundos, opcionales.
 //    dailyDouble: true  → "¡Doble o Nada!" (el equipo apuesta). Opcional.
 //
@@ -61,30 +62,29 @@ const GAME_DATA = {
           // Elección 2006
           question: "¿Qué presidente dijo \"haiga sido como haiga sido\"?",
           options: ["Felipe Calderón", "Vicente Fox", "Enrique Peña Nieto"],
-          video: null, // TODO: link del video
+          video: { youtube: "1aCs2oo-DYs", start: 114 }, // 1:54
         },
         {
           // Primer debate presidencial, 22 de abril de 2018
           question: "En el debate de 2018, ¿qué propuso El Bronco para los funcionarios que roben?",
           options: ["Mocharles la mano", "Encerrarlos en las Islas Marías", "Ponerlos a barrer el Zócalo"],
-          video: null, // TODO: link del video
+          video: { youtube: "9q84tMRNG88" },
         },
         {
           // Último Grito, 15 de septiembre de 2018
           question: "En su último Grito, ¿qué intentó hacer Peña Nieto con las manos?",
           options: ["Un corazón", "La señal de amor y paz", "Un pulgar arriba"],
-          video: null, // TODO: link del video
+          video: { file: "https://media.tenor.com/ds3AJk1N1QEAAAPo/pe%C3%B1a-love.mp4", loop: true }, // GIF de Tenor
         },
         {
-          // TODO: confirmar la frase exacta del clip
           question: "Peña Nieto dijo que estaba a un minuto de aterrizar... \"no, menos, como a...\"",
           options: ["Cinco minutos", "Treinta segundos", "Diez segundos"],
-          video: null, // TODO: link del video
+          video: { youtube: "WvnUYkHN2qA" },
         },
         {
           question: "¿Qué dos ciudades confundió Peña Nieto con estados?",
           options: ["León y Lagos de Moreno", "Monterrey y Saltillo", "Cancún y Acapulco"],
-          video: null, // TODO: link del video
+          video: { youtube: "TcneyYxE5EY", start: 25 },
         },
       ],
     },

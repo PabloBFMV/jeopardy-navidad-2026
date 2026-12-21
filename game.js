@@ -261,6 +261,7 @@
       let src = video.file;
       if (video.start || video.end) src += `#t=${video.start || 0}${video.end ? "," + video.end : ""}`;
       const v = el("video", { src, controls: "", autoplay: "" });
+      if (video.loop) v.loop = true; // for GIF-style clips
       wrap.append(v);
     }
     wrap.scrollIntoView({ behavior: "smooth", block: "center" });
