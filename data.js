@@ -49,7 +49,7 @@ const GAME_DATA = {
         {
           // 3 recomendaciones a Carlos Trejo
           question: "¿Cuál es uno de los 3 consejos que Alfredo Adame le dio a Carlos Trejo?",
-          options: ["Que te bañes", "Que seas más hombre", "Que te mueras"],
+          options: ["Que te perfumes", "Que seas más hombre", "Que te mueras"],
           video: { youtube: "rJKvBAC8vzE", start: 4602 }, // 1:16:42
         },
       ],
