@@ -162,31 +162,31 @@ const GAME_DATA = {
           // Ventaneando, anuncio en vivo de Hellmann's
           question: "Anunciando mayonesa Hellmann's en vivo, ¿qué marca dijo Pedro Sola?",
           options: ["McCormick", "Kraft", "La Costeña"],
-          video: null, // TODO: link del video
+          video: { youtube: "mUf2vTaRolI" },
         },
         {
           // Sopa de Videos (Cámara Infraganti), 1995
           question: "¿Qué canción bailaba la botarga del Cacahuatazo antes de caerse?",
           options: ["El Ratón Vaquero", "La Macarena", "Payaso de Rodeo"],
-          video: null, // TODO: link del video
+          video: { youtube: "glaFn_mdqdQ" },
         },
         {
           // Ventaneando
           question: "¿Qué se tragó Pedro Sola en vivo junto con su café?",
           options: ["Una mosca de panteón", "Una cucaracha", "Un arete de Pati Chapoy"],
-          video: null, // TODO: link del video
+          video: { youtube: "DJWii5hB3tI" },
         },
         {
           // 16 de marzo de 2008
           question: "¿Dónde fue la famosa batalla de emos contra punks en 2008?",
           options: ["Glorieta de Insurgentes", "Fuente de Cibeles", "Monumento a la Revolución"],
-          video: null, // TODO: link del video
+          video: { youtube: "rwFDXYmbqnQ", start: 109 }, // 1:49,
         },
         {
-          // TODO: "Masturbante", Galilea Montijo
-          question: "Pregunta pendiente: \"Masturbante\" de Galilea Montijo",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // "Masturbante"
+          question: "¿Qué estaba enseñando a hacer Galilea Montijo cuando se le salió \"masturbante\"?",
+          options: ["Un turbante", "Una trenza", "Un chongo"],
+          video: { youtube: "nVcU3DyZuik" },
         },
       ],
     },
