@@ -183,8 +183,8 @@ const GAME_DATA = {
           video: null, // TODO: link del video
         },
         {
-          // TODO: "Masturbante", Andrea Legarreta
-          question: "Pregunta pendiente: \"Masturbante\" de Andrea Legarreta",
+          // TODO: "Masturbante", Galilea Montijo
+          question: "Pregunta pendiente: \"Masturbante\" de Galilea Montijo",
           options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
           video: null,
         },
