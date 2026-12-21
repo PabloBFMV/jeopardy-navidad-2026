@@ -26,9 +26,9 @@ const GAME_DATA = {
       questions: [
         {
           // Luisito Rey Show, enero 2024
-          question: "Cuando le preguntaron por Goku, Adame contestó...",
-          options: ["\"¿Te refieres a Magaly Chávez?\"", "\"¿Te refieres a Carlos Trejo?\"", "\"¿Ese quién es, otro actor?\""],
-          video: null, // TODO: link del video
+          question: "¿Con quién confundió Alfredo Adame a su exnovia Magaly Chávez?",
+          options: ["Goku", "Pikachu", "Naruto"],
+          video: { youtube: "GaEkRzE5pDQ", start: 718 }, // 11:58
         },
         {
           question: "¿A quién le dijo Adame \"¡Quítate, perra!\" en pleno programa matutino?",
