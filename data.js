@@ -146,7 +146,6 @@ const GAME_DATA = {
           question: "¿Qué dijo Danielle Dithurbide, sin saber que seguía al aire, después de entrevistar a un hombre con hipertricosis?",
           options: ["\"No, qué cabrón\"", "\"Qué bárbaro, ¿no?\"", "\"Pobrecito señor\""],
           video: { youtube: "6Coug-IzG-k" },
-          dailyDouble: true,
         },
         {
           // Lo trolearon en los saludos de los televidentes
