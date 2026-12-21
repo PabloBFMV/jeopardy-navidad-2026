@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeopardy Navideño 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+
+  <!-- ============ SETUP ============ -->
+  <section id="setup" class="screen">
+    <h1 class="logo" data-title></h1>
+    <div class="setup-card">
+      <h2>Equipos</h2>
+      <div id="team-inputs"></div>
+      <div class="setup-actions">
+        <button id="add-team" class="btn ghost">+ Agregar equipo</button>
+        <button id="start-game" class="btn gold">¡A jugar!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GAME ============ -->
+  <section id="game" class="screen hidden">
+    <header class="topbar">
+      <h1 class="logo small" data-title></h1>
+      <div class="topbar-actions">
+        <button id="go-final" class="btn gold">Jeopardy Final</button>
+        <button id="reset-game" class="btn ghost">Reiniciar</button>
+      </div>
+    </header>
+    <main id="board"></main>
+    <footer id="scoreboard"></footer>
+  </section>
+
+  <!-- ============ QUESTION MODAL ============ -->
+  <div id="modal" class="overlay hidden">
+    <div class="modal-inner">
+      <div class="q-header">
+        <span id="q-category"></span>
+        <span id="q-value"></span>
+      </div>
+
+      <!-- Daily Double -->
+      <div id="dd-panel" class="hidden">
+        <div class="dd-title">¡DOBLE O NADA!</div>
+        <div class="dd-row">
+          <label>Equipo
+            <select id="dd-team"></select>
+          </label>
+          <label>Apuesta
+            <input id="dd-wager" type="number" min="0" step="100">
+          </label>
+          <button id="dd-go" class="btn gold">Ver pregunta</button>
+        </div>
+        <div id="dd-max" class="hint"></div>
+      </div>
+
+      <div id="q-body">
+        <div id="q-text"></div>
+        <div id="options"></div>
+        <div id="video-wrap" class="hidden"></div>
+
+        <div class="controls">
+          <button id="btn-reveal" class="btn gold">Revelar <kbd>Espacio</kbd></button>
+          <button id="btn-video" class="btn red hidden">Ver video <kbd>V</kbd></button>
+          <button id="btn-close" class="btn ghost">Volver al tablero <kbd>Esc</kbd></button>
+        </div>
+
+        <div id="award"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FINAL JEOPARDY ============ -->
+  <div id="final" class="overlay hidden">
+    <div class="modal-inner">
+      <div class="q-header">
+        <span>JEOPARDY FINAL</span>
+        <span id="final-category"></span>
+      </div>
+
+      <div id="final-wagers">
+        <p class="hint">Cada equipo apuesta en secreto (máximo: lo que tiene).</p>
+        <div id="final-wager-inputs"></div>
+        <button id="final-show" class="btn gold">Ver pregunta</button>
+      </div>
+
+      <div id="final-body" class="hidden">
+        <div id="final-text"></div>
+        <div id="final-options"></div>
+        <div id="final-video-wrap" class="hidden"></div>
+        <div class="controls">
+          <button id="final-reveal" class="btn gold">Revelar</button>
+          <button id="final-video" class="btn red hidden">Ver video</button>
+        </div>
+        <div id="final-judging" class="hidden">
+          <p class="hint">¿Quién le atinó?</p>
+          <div id="final-judge-rows"></div>
+          <button id="final-apply" class="btn gold">Ver ganador</button>
+        </div>
+      </div>
+
+      <div id="final-results" class="hidden"></div>
+
+      <div class="controls">
+        <button id="final-close" class="btn ghost">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+// =====================================================================
+//  JEOPARDY NAVIDEÑO 2026 — PREGUNTAS
+//  Este es el único archivo que tienes que editar.
+//
+//  Cada pregunta:
+//    question:    el texto de la pregunta
+//    options:     3 respuestas. ¡LA PRIMERA SIEMPRE ES LA CORRECTA!
+//                 (el juego las revuelve al mostrarlas)
+//    video:       de dónde sale el meme (opcional, puede ser null)
+//                   YouTube:  { youtube: "dQw4w9WgXcQ", start: 42, end: 55 }
+//                   Local:    { file: "videos/adame.mp4", start: 3, end: 12 }
+//                 start/end en segundos, opcionales.
+//    dailyDouble: true  → "¡Doble o Nada!" (el equipo apuesta). Opcional.
+//
+//  El ID de YouTube es lo que va después de "watch?v=" en el link.
+//  Las preguntas van en orden de valor: 200, 400, 600, 800, 1000.
+// =====================================================================
+
+const GAME_DATA = {
+  title: "JEOPARDY NAVIDEÑO 2026",
+  values: [200, 400, 600, 800, 1000],
+
+  categories: [
+    {
+      name: "Alfredo Adame",
+      questions: [
+        { question: "Pregunta pendiente (200)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+      ],
+    },
+    {
+      name: "Presidentes",
+      questions: [
+        // Ejemplos: verifica y agrega el video.
+        {
+          question: "¿Qué presidente le dijo a Fidel Castro \"comes y te vas\"?",
+          options: ["Vicente Fox", "Felipe Calderón", "Ernesto Zedillo"],
+          video: null,
+        },
+        {
+          question: "¿Quién respondió \"¿Y yo por qué?\"",
+          options: ["Vicente Fox", "Enrique Peña Nieto", "Carlos Salinas"],
+          video: null,
+        },
+        {
+          question: "En la FIL 2011, ¿qué no pudo contestar Peña Nieto?",
+          options: ["Tres libros que marcaron su vida", "La letra del himno nacional", "Cuántos estados tiene México"],
+          video: null,
+        },
+        {
+          question: "¿Quién dijo \"haiga sido como haiga sido\"?",
+          options: ["Felipe Calderón", "Vicente Fox", "AMLO"],
+          video: null,
+        },
+        {
+          question: "Según AMLO, la corrupción es...",
+          options: ["Fuchi, guácala", "Me canso ganso", "Abrazos, no balazos"],
+          video: null,
+        },
+      ],
+    },
+    {
+      name: "Rosa de Guadalupe",
+      questions: [
+        {
+          question: "¿Qué siente el protagonista cuando llega el milagro?",
+          options: ["Un airecito", "Un escalofrío", "Ganas de llorar"],
+          video: null,
+        },
+        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+      ],
+    },
+    {
+      name: "Noticieros",
+      questions: [
+        { question: "Pregunta pendiente (200)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null, dailyDouble: true },
+        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+      ],
+    },
+    {
+      name: "TV Mexicana",
+      questions: [
+        {
+          question: "¿En qué telenovela gritó Soraya Montenegro \"¡Maldita lisiada!\"?",
+          options: ["María la del Barrio", "Marimar", "Rosalinda"],
+          video: null,
+        },
+        {
+          question: "¿Quién lo hacía \"sin querer queriendo\"?",
+          options: ["El Chavo del 8", "El Chapulín Colorado", "Chabelo"],
+          video: null,
+        },
+        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+      ],
+    },
+    {
+      name: "Entrevistas",
+      questions: [
+        { question: "Pregunta pendiente (200)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (400)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (600)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (800)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+        { question: "Pregunta pendiente (1000)", options: ["Correcta", "Incorrecta 1", "Incorrecta 2"], video: null },
+      ],
+    },
+  ],
+
+  // Jeopardy Final: cada equipo apuesta en secreto antes de ver la pregunta.
+  final: {
+    category: "Pendiente",
+    question: "Pregunta final pendiente",
+    options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
+    video: null,
+  },
+};
