@@ -243,11 +243,13 @@
   function playVideo(wrap, video) {
     wrap.classList.remove("hidden");
     wrap.innerHTML = "";
-    if (!video || (!video.youtube && !video.file)) {
+    if (!video || (!video.youtube && !video.file && !video.image)) {
       wrap.append(el("div", { class: "no-video" }, "Esta pregunta no tiene video (todavía)."));
       return;
     }
-    if (video.youtube) {
+    if (video.image) {
+      wrap.append(el("img", { src: video.image, alt: "" }));
+    } else if (video.youtube) {
       const params = new URLSearchParams({ autoplay: 1, rel: 0 });
       if (video.start) params.set("start", video.start);
       if (video.end) params.set("end", video.end);

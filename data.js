@@ -10,6 +10,7 @@
 //                   YouTube:  { youtube: "dQw4w9WgXcQ", start: 42, end: 55 }
 //                   Local:    { file: "videos/adame.mp4", start: 3, end: 12 }
 //                   GIF:      { file: "https://media.tenor.com/....mp4", loop: true }
+//                   Imagen:   { image: "img/foto.jpg" }
 //                 start/end en segundos, opcionales.
 //    dailyDouble: true  → "¡Doble o Nada!" (el equipo apuesta). Opcional.
 //
@@ -226,9 +227,9 @@ const GAME_DATA = {
 
   // Jeopardy Final: cada equipo apuesta en secreto antes de ver la pregunta.
   final: {
-    category: "Pendiente",
-    question: "Pregunta final pendiente",
-    options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-    video: null,
+    category: "Comentarios de YouTube",
+    question: "Según un famoso comentario de YouTube, ¿qué es Cepillín?",
+    options: ["Naco y estúpido", "Un genio incomprendido", "El rey de las fiestas infantiles"],
+    video: { image: "img/nacoyestupido.jpg" },
   },
 };
