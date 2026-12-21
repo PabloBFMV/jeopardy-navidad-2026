@@ -41,10 +41,10 @@ const GAME_DATA = {
           video: { youtube: "TadJhm6nAVM" },
         },
         {
-          // TODO: "Ojalá pase por 50 más"
-          question: "Pregunta pendiente: \"Ojalá pase por 50 más\"",
-          options: ["Correcta", "Incorrecta 1", "Incorrecta 2"],
-          video: null,
+          // "Ojalá pase por 50 más"
+          question: "¿Qué le deseó Alfredo Adame a Andrea Legarreta cuando le dijeron que estaba pasando por malos momentos?",
+          options: ["Que se queme en leña verde en el infierno", "Que se mejore, y que cuenta con todo mi apoyo", "No me importa"],
+          video: null, // TODO: link del video
         },
         {
           // TODO: 3 recomendaciones a Carlos Trejo
