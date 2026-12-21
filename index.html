@@ -61,7 +61,7 @@
       <div id="q-body">
         <div id="q-text"></div>
         <div id="options"></div>
-        <div id="video-wrap" class="hidden"></div>
+        <div id="picks" class="picks"></div>
 
         <div class="controls">
           <button id="btn-reveal" class="btn gold">Revelar <kbd>Espacio</kbd></button>
@@ -69,7 +69,7 @@
           <button id="btn-close" class="btn ghost">Volver al tablero <kbd>Esc</kbd></button>
         </div>
 
-        <div id="award"></div>
+        <div id="video-wrap" class="hidden"></div>
       </div>
     </div>
   </div>
@@ -91,16 +91,13 @@
       <div id="final-body" class="hidden">
         <div id="final-text"></div>
         <div id="final-options"></div>
-        <div id="final-video-wrap" class="hidden"></div>
+        <div id="final-picks" class="picks"></div>
         <div class="controls">
           <button id="final-reveal" class="btn gold">Revelar</button>
           <button id="final-video" class="btn red hidden">Ver la prueba</button>
+          <button id="final-winner" class="btn gold hidden">Ver ganador</button>
         </div>
-        <div id="final-judging" class="hidden">
-          <p class="hint">¿Quién le atinó?</p>
-          <div id="final-judge-rows"></div>
-          <button id="final-apply" class="btn gold">Ver ganador</button>
-        </div>
+        <div id="final-video-wrap" class="hidden"></div>
       </div>
 
       <div id="final-results" class="hidden"></div>

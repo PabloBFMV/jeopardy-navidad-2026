@@ -162,7 +162,8 @@
       value: D.values[qi],
       order: shuffle(q.options.map((text, idx) => ({ text, correct: idx === 0 }))),
       revealed: false,
-      awards: {},      // teamIndex -> +1 | -1
+      picks: {},       // teamIndex -> option index (in shuffled order)
+      result: null,    // teamIndex -> points won/lost, after reveal
       ddTeam: null,
     };
 
@@ -218,24 +219,86 @@
   function showQuestionBody() {
     $("#q-body").classList.remove("hidden");
     $("#q-text").textContent = current.q.question;
-    renderOptions($("#options"), current.order, false);
-    renderAward();
+    refreshQuestion();
   }
 
-  function renderOptions(container, order, revealed) {
+  // ---- picks: every team chooses A/B/C before the answer can be revealed
+
+  const activeTeams = () =>
+    current.ddTeam !== null ? [current.ddTeam] : state.teams.map((_, i) => i);
+  const missing = (picks, teams) => teams.filter((i) => picks[i] === undefined);
+
+  // Options, with a chip for each team that chose it.
+  function renderOptions(container, order, revealed, picks = {}) {
     container.innerHTML = "";
     order.forEach((o, i) => {
       const cls = "option" + (revealed ? (o.correct ? " correct" : " wrong") : "");
+      const chips = el("div", { class: "chips" });
+      Object.entries(picks).forEach(([t, p]) => {
+        if (p === i) chips.append(el("span", { class: "chip" }, state.teams[t].name));
+      });
       container.append(el("div", { class: cls },
-        el("span", { class: "letter" }, LETTERS[i]),
-        el("span", {}, o.text)));
+        el("div", { class: "opt-main" },
+          el("span", { class: "letter" }, LETTERS[i]),
+          el("span", {}, o.text)),
+        chips));
     });
+  }
+
+  // One row per team with A/B/C buttons. After the reveal: locked, with points shown.
+  function renderPicks(box, teams, nOptions, picks, onPick, result) {
+    box.innerHTML = "";
+    teams.forEach((i) => {
+      const row = el("div", { class: "pick-team" }, el("span", { class: "name" }, state.teams[i].name));
+      for (let oi = 0; oi < nOptions; oi++) {
+        row.append(el("button", {
+          class: "btn small pick " + (picks[i] === oi ? "gold" : "ghost"),
+          onclick: () => onPick(i, oi),
+        }, LETTERS[oi]));
+      }
+      if (result) {
+        row.querySelectorAll("button").forEach((b) => (b.disabled = true));
+        const d = result[i];
+        row.append(el("span", { class: "delta " + (d > 0 ? "pos" : d < 0 ? "neg" : "zero") },
+          d > 0 ? `+${money(d)}` : d < 0 ? `−${money(-d)}` : "+$0"));
+      }
+      box.append(row);
+    });
+    const waiting = missing(picks, teams);
+    if (!result && waiting.length) {
+      box.append(el("div", { class: "hint" },
+        `Esperando a: ${waiting.map((i) => state.teams[i].name).join(", ")}`));
+    }
+  }
+
+  function refreshQuestion() {
+    const teams = activeTeams();
+    renderOptions($("#options"), current.order, current.revealed, current.picks);
+    renderPicks($("#picks"), teams, current.order.length, current.picks, (i, oi) => {
+      if (current.revealed) return;
+      current.picks[i] = oi;
+      refreshQuestion();
+    }, current.result);
+    $("#btn-reveal").disabled = missing(current.picks, teams).length > 0;
   }
 
   function reveal() {
     if (!current || current.revealed || $("#q-body").classList.contains("hidden")) return;
+    const teams = activeTeams();
+    if (missing(current.picks, teams).length) return;
+
     current.revealed = true;
-    renderOptions($("#options"), current.order, true);
+    current.result = {};
+    teams.forEach((i) => {
+      const ok = current.order[current.picks[i]].correct;
+      // Normal question: right = +value, wrong = 0. Daily Double: wrong loses the bet.
+      const d = ok ? current.value : current.ddTeam !== null ? -current.value : 0;
+      state.teams[i].score += d;
+      current.result[i] = d;
+    });
+    save();
+    renderScores();
+    refreshQuestion();
     $("#btn-reveal").classList.add("hidden");
     $("#btn-video").classList.remove("hidden");
   }
@@ -269,31 +332,6 @@
     wrap.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
-  function renderAward() {
-    const box = $("#award");
-    box.innerHTML = "";
-    const teams = current.ddTeam !== null ? [current.ddTeam] : state.teams.map((_, i) => i);
-    teams.forEach((i) => {
-      const a = current.awards[i] || 0;
-      box.append(el("div", { class: "award-team" },
-        el("span", { class: "name" }, state.teams[i].name),
-        el("button", { class: "btn gold small" + (a === 1 ? " done" : ""), onclick: () => award(i, 1) }, `✔ +${current.value}`),
-        el("button", { class: "btn red small" + (a === -1 ? " done" : ""), onclick: () => award(i, -1) }, `✘ −${current.value}`),
-      ));
-    });
-  }
-
-  // Clicking the same button again undoes it; clicking the other switches.
-  function award(i, dir) {
-    const prev = current.awards[i] || 0;
-    const next = prev === dir ? 0 : dir;
-    state.teams[i].score += (next - prev) * current.value;
-    current.awards[i] = next;
-    save();
-    renderAward();
-    renderScores();
-  }
-
   function closeQuestion() {
     $("#video-wrap").innerHTML = "";
     $("#modal").classList.add("hidden");
@@ -311,14 +349,15 @@
     final = {
       order: shuffle(f.options.map((text, idx) => ({ text, correct: idx === 0 }))),
       wagers: [],
-      results: [],
+      picks: {},
+      result: null,
     };
 
     $("#final-category").textContent = f.category;
     $("#final-wagers").classList.remove("hidden");
     $("#final-body").classList.add("hidden");
     $("#final-results").classList.add("hidden");
-    $("#final-judging").classList.add("hidden");
+    $("#final-winner").classList.add("hidden");
     $("#final-video-wrap").classList.add("hidden");
     $("#final-video-wrap").innerHTML = "";
     $("#final-reveal").classList.remove("hidden");
@@ -345,41 +384,40 @@
     $("#final-wagers").classList.add("hidden");
     $("#final-body").classList.remove("hidden");
     $("#final-text").textContent = D.final.question;
-    renderOptions($("#final-options"), final.order, false);
+    refreshFinal();
+  }
+
+  function refreshFinal() {
+    const teams = state.teams.map((_, i) => i);
+    renderOptions($("#final-options"), final.order, !!final.result, final.picks);
+    renderPicks($("#final-picks"), teams, final.order.length, final.picks, (i, oi) => {
+      if (final.result) return;
+      final.picks[i] = oi;
+      refreshFinal();
+    }, final.result);
+    $("#final-reveal").disabled = missing(final.picks, teams).length > 0;
   }
 
   function revealFinal() {
-    renderOptions($("#final-options"), final.order, true);
-    $("#final-reveal").classList.add("hidden");
-    $("#final-video").classList.remove("hidden");
-
-    final.results = state.teams.map(() => false);
-    const box = $("#final-judge-rows");
-    box.innerHTML = "";
-    state.teams.forEach((t, i) => {
-      const yes = el("button", { class: "btn ghost small" }, "✔ Acertó");
-      const no = el("button", { class: "btn red small done" }, "✘ Falló");
-      const set = (val) => {
-        final.results[i] = val;
-        yes.className = "btn small " + (val ? "gold" : "ghost");
-        no.className = "btn small " + (val ? "ghost" : "red");
-      };
-      yes.onclick = () => set(true);
-      no.onclick = () => set(false);
-      box.append(el("div", { class: "judge-row" },
-        el("span", { class: "name" }, `${t.name} · ${money(final.wagers[i])}`), yes, no));
-    });
-    $("#final-judging").classList.remove("hidden");
-  }
-
-  function applyFinal() {
-    state.teams.forEach((t, i) => {
-      t.score += (final.results[i] ? 1 : -1) * final.wagers[i];
+    const teams = state.teams.map((_, i) => i);
+    if (final.result || missing(final.picks, teams).length) return;
+    final.result = {};
+    teams.forEach((i) => {
+      const ok = final.order[final.picks[i]].correct;
+      const d = (ok ? 1 : -1) * final.wagers[i];
+      state.teams[i].score += d;
+      final.result[i] = d;
     });
     state.finalDone = true;
     save();
     renderScores();
+    refreshFinal();
+    $("#final-reveal").classList.add("hidden");
+    $("#final-video").classList.remove("hidden");
+    $("#final-winner").classList.remove("hidden");
+  }
 
+  function showWinner() {
     $("#final-body").classList.add("hidden");
     const res = $("#final-results");
     res.innerHTML = "";
@@ -417,7 +455,7 @@
     $("#final-show").onclick = showFinalQuestion;
     $("#final-reveal").onclick = revealFinal;
     $("#final-video").onclick = () => playVideo($("#final-video-wrap"), D.final.video);
-    $("#final-apply").onclick = applyFinal;
+    $("#final-winner").onclick = showWinner;
     $("#final-close").onclick = closeFinal;
 
     document.addEventListener("keydown", (e) => {
