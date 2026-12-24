@@ -45,7 +45,7 @@ body {
   font-size: clamp(2.5rem, 7vw, 6rem);
   text-align: center;
 }
-.logo.small { font-size: clamp(1.4rem, 3vw, 2.4rem); text-align: left; }
+.logo.small { font-size: clamp(1rem, 2.1vw, 2.4rem); text-align: left; }
 .logo.home { font-size: clamp(1.8rem, 4.5vw, 4rem); max-width: 90vw; line-height: 1.2; text-wrap: balance; }
 
 .btn {
@@ -93,7 +93,7 @@ kbd {
 /* ---------- game ---------- */
 #game { display: flex; flex-direction: column; padding: 1rem 1.5rem; gap: 1rem; }
 .topbar { display: flex; align-items: center; justify-content: space-between; }
-.topbar-actions { display: flex; gap: .6rem; }
+.topbar-actions { display: flex; gap: .6rem; flex-shrink: 0; }
 
 #board {
   flex: 1;

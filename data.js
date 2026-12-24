@@ -19,7 +19,7 @@
 // =====================================================================
 
 const GAME_DATA = {
-  title: "JEOPARDY NAVIDEÑO 2026",
+  title: "Navidad Sánchez Hernández/Hermosillo Pérez/Chacón Alanis 2026",
   homeTitle: "Navidad Sánchez Hernández/Hermosillo Pérez/Chacón Alanis 2026",
   values: [200, 400, 600, 800, 1000],
 
