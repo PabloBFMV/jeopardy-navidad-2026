@@ -151,7 +151,7 @@ const GAME_DATA = {
         {
           // Lo trolearon en los saludos de los televidentes
           question: "Leyendo comentarios de los televidentes, ¿a qué familia le mandó saludos el conductor?",
-          options: ["Familia Ledezma Madas", "Familia Rosas Pinto", "Familia Garza Pérez"],
+          options: ["Familia Ledezma Madas", "Familia Vergara Parada", "Familia Rosas Delano"],
           video: { youtube: "DrA0VfhpnTY" },
         },
       ],
