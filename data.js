@@ -229,7 +229,7 @@ const GAME_DATA = {
   final: {
     category: "Comentarios de YouTube",
     question: "Según un famoso comentario de YouTube, ¿qué es Cepillín?",
-    options: ["Naco y estúpido", "Un genio incomprendido", "El rey de las fiestas infantiles"],
+    options: ["Naco y estúpido", "Corriente y menso", "Ridículo y desafinado"],
     video: { image: "img/nacoyestupido.jpg" },
   },
 };
