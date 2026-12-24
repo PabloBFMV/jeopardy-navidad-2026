@@ -218,7 +218,7 @@ const GAME_DATA = {
         },
         {
           question: "Este entrevistador se cae de una \"píldora\". ¿Qué es realmente?",
-          options: ["Un montón de tierra", "Una duna de arena", "Un tope"],
+          options: ["Un montón de tierra", "Una coladera", "Un tope"],
           video: { youtube: "lZ5-vSDaGTc" },
         },
       ],
