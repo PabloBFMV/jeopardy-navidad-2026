@@ -46,6 +46,7 @@ body {
   text-align: center;
 }
 .logo.small { font-size: clamp(1.4rem, 3vw, 2.4rem); text-align: left; }
+.logo.home { font-size: clamp(1.8rem, 4.5vw, 4rem); max-width: 90vw; line-height: 1.2; text-wrap: balance; }
 
 .btn {
   font-family: var(--font-display);

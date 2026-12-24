@@ -440,6 +440,7 @@
   function init() {
     document.title = D.title;
     document.querySelectorAll("[data-title]").forEach((n) => (n.textContent = D.title));
+    document.querySelector("[data-home-title]").textContent = D.homeTitle;
     makeSnow();
 
     $("#add-team").onclick = () => addTeamInput();
