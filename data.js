@@ -180,7 +180,7 @@ const GAME_DATA = {
         {
           // 16 de marzo de 2008
           question: "¿Quién detuvo la pelea de punks vs emos en 2008?",
-          options: ["Un grupo de Hare Krishna", "Los granaderos", "Un mariachi"],
+          options: ["Un grupo de Hare Krishna", "La policía", "Un mariachi"],
           video: { youtube: "rwFDXYmbqnQ", start: 109 }, // 1:49,
         },
         {
