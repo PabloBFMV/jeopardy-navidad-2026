@@ -46,7 +46,7 @@ const GAME_DATA = {
         {
           // "Ojalá pase por 50 más"
           question: "¿Qué le deseó Alfredo Adame a Andrea Legarreta cuando le dijeron que estaba pasando por malos momentos?",
-          options: ["Que se queme en leña verde en el infierno", "Que se mejore, y que cuenta con todo mi apoyo", "No me importa"],
+          options: ["Que se queme en leña verde en el infierno", "Que se la lleve el Chupacabras y no la devuelva", "Que le caiga un piano encima, con todo y pianista"],
           video: { youtube: "F8UkYC2b1LA", start: 45 },
         },
         {
