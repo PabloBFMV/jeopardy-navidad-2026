@@ -80,7 +80,7 @@ const GAME_DATA = {
         },
         {
           question: "Peña Nieto dijo que estaba a un minuto de aterrizar... \"no, menos, como a...\"",
-          options: ["Cinco minutos", "Treinta segundos", "Diez segundos"],
+          options: ["Cinco minutos", "Dos minutos", "Diez minutos"],
           video: { youtube: "WvnUYkHN2qA" },
         },
         {
