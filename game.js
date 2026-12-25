@@ -436,12 +436,32 @@
     final = null;
   }
 
+  // ---------------------------------------------------------------- pantalla completa
+  function toggleFullscreen() {
+    const change = document.fullscreenElement
+      ? document.exitFullscreen()
+      : document.documentElement.requestFullscreen();
+    change.catch(() => {});
+  }
+
+  function setupFullscreen() {
+    if (!document.fullscreenEnabled) return; // p. ej. iPhone
+    const btn = el("button", { id: "fullscreen", class: "btn ghost small", title: "Pantalla completa (F)" }, "⛶");
+    btn.onclick = () => { btn.blur(); toggleFullscreen(); }; // blur: que Espacio/Enter sigan revelando
+    document.body.append(btn);
+    document.addEventListener("keydown", (e) => {
+      if (typing() || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key.toLowerCase() === "f") toggleFullscreen();
+    });
+  }
+
   // ---------------------------------------------------------------- wiring
   function init() {
     document.title = D.title;
     document.querySelectorAll("[data-title]").forEach((n) => (n.textContent = D.title));
     document.querySelector("[data-home-title]").textContent = D.homeTitle;
     makeSnow();
+    setupFullscreen();
 
     $("#add-team").onclick = () => addTeamInput();
     $("#start-game").onclick = startGame;

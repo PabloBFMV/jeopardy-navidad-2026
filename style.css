@@ -64,6 +64,8 @@ body {
 .btn.red { background: var(--red); color: #fff; }
 .btn.ghost { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,.4); }
 .btn.small { font-size: .9rem; padding: .35em .7em; }
+#fullscreen { position: fixed; right: 1rem; bottom: 1rem; z-index: 5; font-size: 1.3rem; opacity: .6; }
+#fullscreen:hover { opacity: 1; }
 .btn:disabled { opacity: .35; cursor: not-allowed; filter: none; transform: none; }
 kbd {
   font-family: monospace; font-size: .7em; opacity: .6;
